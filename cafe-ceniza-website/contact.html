@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Café Ceniza, Manizales</title>
+  <meta name="description" content="Write to Café Ceniza to book workshops, order wholesale coffee or ask a question.">
+  <meta name="author" content="Café Ceniza">
+  <meta property="og:title" content="Contact | Café Ceniza">
+  <meta property="og:description" content="Write to Café Ceniza to book workshops, order wholesale coffee or ask a question.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to main content</a>
+  <!-- header -->
+  <header class="site-header">
+    <a class="logo" href="index.html">Café Ceniza</a>
+    <nav aria-label="Main navigation"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="origin.html">Our Coffee</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+  </header>
+  <!-- main content -->
+  <main id="content">
+    <h1>Write to us</h1>
+
+    <div class="flex">
+      <form class="col form" action="#" method="post">
+        <h2>Contact form</h2>
+        <p>All fields are required.</p>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="reason">Reason</label>
+        <select id="reason" name="reason" required>
+          <option value="">Choose an option</option>
+          <option>Book a workshop</option>
+          <option>Wholesale order</option>
+          <option>Other question</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <label class="check"><input type="checkbox" name="consent" required> I agree that Café Ceniza may use my data to reply to me.</label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <section class="col" aria-labelledby="info-t">
+        <h2 id="info-t">Visit us</h2>
+        <ul class="list">
+          <li>Address: 21st Street #23-45, Manizales, Caldas, Colombia.</li>
+          <li>Phone: +57 606 000 0000 (sample number).</li>
+          <li>Email: hello@cafeceniza.example</li>
+        </ul>
+        <p>We reply within one business day.</p>
+      </section>
+    </div>
+    <figure class="photo">
+      <img src="contact.svg" width="800" height="450" alt="Illustration of a café storefront with an Open sign">
+      <figcaption>Our café in downtown Manizales.</figcaption>
+    </figure>
+  </main>
+  <!-- footer -->
+  <footer class="site-footer">
+    <p>Café Ceniza · 21st Street #23-45, Manizales, Caldas, Colombia · <a href="contact.html">Contact us</a></p>
+    <p>Café Ceniza is a fictional business created for a class project. Useful resource: <a href="https://federaciondecafeteros.org/" target="_blank" rel="noopener">National Federation of Coffee Growers of Colombia</a> (opens in a new tab).</p>
+  </footer>
+</body>
+</html>
